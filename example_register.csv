@@ -1,0 +1,11 @@
+rule_id,source,destination,kind,opened,closed
+MIG-001 SUM host to ECC DB,sum_host,ecc_db,admin,2026-01-05,2026-10-30
+MIG-002 SUM host to HANA DB,sum_host,rise_db,admin,2026-01-05,2026-10-30
+MIG-003 staging share (ECC side),ecc_app,staging,share_rw,2026-01-05,
+MIG-004 staging share (RISE side),staging,rise_db,share_rw,2026-01-05,
+MIG-005 project network to SUM host,user_lan,sum_host,admin,2026-01-05,2026-09-15
+MIG-006 vendor VPN to SUM host,vendor_vpn,sum_host,admin,2026-01-12,
+MIG-007 jump host to HANA DB (validation),jump_host,rise_db,admin,2026-06-01,2026-09-30
+MIG-008 shared account ECC DB to HANA DB,ecc_db,rise_db,shared_cred,2026-01-05,
+MIG-009 shared account SUM host to HANA DB,sum_host,rise_db,shared_cred,2026-01-05,
+MIG-010 shared account SUM host to ECC DB,sum_host,ecc_db,shared_cred,2026-01-05,2026-12-01
